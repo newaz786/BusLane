@@ -1,0 +1,6 @@
+{
+  "name": "BusLane",
+  "description": "Real-time timetables, route maps, and live departure boards for every bus in your city.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
